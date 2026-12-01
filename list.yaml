@@ -1,3 +1,19 @@
+salmane2026lessons:
+  type: article
+  title: Some Lessons learnt on FPM promises with NixOS-Compose
+  author:
+    - Salmane, Amine
+    - Sun, Yifei
+    - Brunie, Hugo
+    - Richard, Olivier
+  date: 2026-12
+  url: https://doi.org/10.65590/conferences.v1i1.6
+  parent:
+    type: periodical
+    title: Open Conference Insights
+    volume: 1
+    issue: 1
+
 sun2026semantix:
   type: article
   title: "SemantiX: A Compatibility Checker between Applications and Compositions of Distributed Systems"
