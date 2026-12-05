@@ -8,7 +8,7 @@ workflows:
     '.github/workflows/release.yaml':
         - 'actions/attest-build-provenance@v4.2.2'
         - 'actions/checkout@v7.0.1'
-        - 'cachix/install-nix-action@v32.1.1'
+        - 'nixos/nix-installer-action@v1.1.0'
         - 'softprops/action-gh-release@v3.0.6'
 dependencies:
     'actions/attest-build-provenance@v4.2.2':
@@ -28,11 +28,11 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'cachix/install-nix-action@v32.1.1':
-        ref: 'v32.1.1'
-        commit: 'sha1-f0447bf06aa65bf41cbcb8dc59be1676534b620c'
-        owner_id: 36824654
-        repo_id: 212301524
+    'nixos/nix-installer-action@v1.1.0':
+        ref: 'v1.1.0'
+        commit: 'sha1-525a109640dd0e2661aece85cabc342927c86c4e'
+        owner_id: 487568
+        repo_id: 1140751168
     'softprops/action-gh-release@v3.0.6':
         ref: 'v3.0.6'
         commit: 'sha1-76df9a0d4636bcedaa4271df5a97749b18adabf5'
