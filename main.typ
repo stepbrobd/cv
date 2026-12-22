@@ -244,6 +244,7 @@
 )[
   - Nixpkgs committer, OCaml maintainer, Rocq/Coq maintainer, Darwin maintainer
   - #link("https://github.com/nix-community/colmena")[Colmena] primary/core maintainer
+  - #link("https://lore.kernel.org/all/?q=Yifei+Sun&x=t")[Linux kernel] contributor (#link("https://www.cve.org/CVERecord?id=CVE-2026-157675")[CVE-2026-157675])
   - #link("https://github.com/ngi-nix/forge")[NGI Forge] Working Group mentor, NixOS Foundation SoN 2026 (NLnet)
   - #link("https://2026.splashcon.org/profile/yifeisun")[OOPSLA \'26 Artifact Evaluation Committee] member
   - #link("https://icfp26.sigplan.org/profile/yifeisun")[ICFP \'26 Artifact Evaluation Committee] member
